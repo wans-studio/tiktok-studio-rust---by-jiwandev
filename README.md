@@ -11,16 +11,17 @@
 
 ---
 
-## Unduh & Instalasi
+## Unduh & Instalasi (`v1.6.4`)
 
-1. Buka halaman **[Releases](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases)** dan unduh **`TikTok-Studio-Rust-by-jiwandev-Setup.exe`** (`~10.17 MB`).
+1. Buka halaman **[Releases](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases)** dan unduh **`TikTok-Studio-Rust-by-jiwandev-Setup.exe`** (`~10.30 MB`).
 2. Jalankan installer, pilih folder instalasi dan opsi shortcut, lalu klik **Install Now**.
-3. Buka **TikTok Studio Rust — by JiwanDev**. Pada peluncuran pertama, klik **Download v1.41.2** pada popup **TikTok LIVE Engine Setup** untuk mengunduh *core* MediaSDK resmi TikTok secara otomatis (terverifikasi MD5 & Windows Authenticode).
+   - **Upgrade dari versi lama (`v1.6.3`):** cukup **timpa di folder instalasi lama** — **TikTok Engine (`.runtime`) dipakai ulang otomatis** (tidak perlu download ulang) dan akun login/scene di `.userdata` tetap aman.
+3. Buka **TikTok Studio Rust — by JiwanDev**. Untuk pengguna baru, klik **Download v1.41.2** pada popup **TikTok LIVE Engine Setup** untuk mengunduh *core* MediaSDK resmi TikTok secara otomatis (terverifikasi MD5 & Windows Authenticode).
 4. Login akun TikTok Anda melalui **QR Code** atau **Browser Login**, lalu mulai siaran.
 
-| File Installer | Ukuran | SHA256 |
-| :--- | :---: | :--- |
-| `TikTok-Studio-Rust-by-jiwandev-Setup.exe` | 10.17 MB | `7DBCF08B88D00CDF6965859340067B93CD16CCB1282B270C4E3BD0C9B922008E` |
+| File Installer | Versi | Ukuran | SHA256 |
+| :--- | :---: | :---: | :--- |
+| `TikTok-Studio-Rust-by-jiwandev-Setup.exe` | `v1.6.4` | 10.30 MB | `39DAC10524328377BA09BA45DBB416329231BF5C17D6E5D50FEC3C985BE0E5EE` |
 
 ---
 
@@ -33,13 +34,15 @@
 - **Sumber Visual Lengkap & Filter:** Display/Game/Window Capture, Camera, Browser Source, Media/Video, Text, Image, Color, Slideshow, Alert Box, LIVE Wishes, hingga **Mobile Casting (iOS AirPlay & Android Wireless/USB)**.
 - **1-Click Import & Export Scenes:** Migrasi langsung dari **OBS Studio**, **Streamlabs Desktop** (termasuk `.overlay`), atau backup JSON (dilengkapi redaksi token URL Browser Source saat ekspor).
 
-### Fitur Pro Kreator
-- **Replay Buffer / Instant Clip:** Simpan klip momen instan (`15s`, `30s`, `60s`, `120s`) dari dock **Controls** atau hotkey.
-- **Audio Ducking (Sidechain) & Per-Scene Audio Binding:** Menurunkan volume musik/game otomatis saat mikrofon aktif (indikator **`DUCK`**) serta mengikat channel audio ke scene tertentu.
-- **Multi-Track Audio Recording (`T1–T6`):** Pisahkan track audio rekaman (termasuk preset *Stream + Split Mic / Desktop*).
-- **Auto-Scene Switcher:** Berpindah scene otomatis berdasarkan aplikasi/judul jendela aktif (misal `valorant.exe` → `Gaming`).
-- **Local Remote Control API (`HTTP` & `WebSocket`):** Kontrol scene, stream, rekaman, dan replay buffer di `127.0.0.1:4455` dengan autentikasi Bearer Token.
-- **Live Feed & Built-in Local TTS:** Menampilkan komentar, gift, dan follow secara real-time dengan pembacaan suara otomatis via **Windows SAPI**.
+### Fitur Pro Kreator & Update Terbaru (`v1.6.4`)
+- **Pro Audio Filters (OBS Expert Mode) & Input `0.0 dB`:** Ketik angka dB presisi langsung di Audio Mixer & Properties, dilengkapi **Gain Filter**, **Noise Gate**, **Compressor Mode Simple & Expert** (Ratio, Threshold, Attack, Release, Makeup Gain + live **Gain Reduction meter**), **Limiter**, dan **Mic Hardware Boost**.
+- **Kamera Face Beauty & Webcam Frame:** Pengaturan *Skin Smooth*, *Brighten*, *Warmth*, *Detail Sharpen*, *Background Blur*, preset 1-klik (*Natural*, *Studio Glow*, *Soft Korean*, *Clean Sharp*), serta bentuk frame *Normal*, *Rounded*, dan *Circle*.
+- **Live Feed Pop-out Upgrade Total:** Fitur **Lock & Click-Through (`Ctrl+Shift+L`)**, **tetap tampil saat jendela utama di-minimize**, header 2 baris responsif anti-tumpang tindih, dan **baris Join terpisah di bawah** dengan komentar mengalir dari bawah ke atas.
+- **Clean Game Only (Emulator & `scrcpy`) + 1-Klik `scrcpy` & Capture Card Audio:** **Auto-Trim Frame** untuk memotong bingkai emulator/HP agar bersih hanya game, launcher **scrcpy (Android USB)** 1-klik di menu Tools, serta dropdown **Audio Monitoring** langsung untuk Capture Card HDMI.
+- **Mobile Web Remote (`/remote`) + QR Code:** Kontrol pindah scene, mute audio, record & replay langsung dari browser HP di jaringan Wi-Fi/LAN yang sama cukup scan QR Code.
+- **Local Plugins Manager (Sandbox Aman):** Pasang overlay HTML lokal, tema CSS Live Feed, dan preset Auto-Scene Switcher dari folder `plugins/` (anti path-traversal & memblokir `.dll`/`.exe`).
+- **In-App Update Checker:** Cek otomatis versi terbaru dari GitHub Releases saat startup atau lewat **Settings → About**, lengkap dengan notifikasi pill di Menu Bar.
+- **Replay Buffer, Audio Ducking, Multi-Track (`T1–T6`), Auto-Scene Switcher & Local TTS:** Semua fitur pro tetap hadir lengkap dan diperkuat dengan perbaikan refresh instan (`assetRev`) untuk source Text/Color/Image tanpa perlu Hide/Show.
 
 ### Keamanan (Security Hardened)
 - Pembatasan navigasi HTTPS khusus domain resmi TikTok pada Browser Login & isolasi *sandbox* Browser Source.
@@ -64,6 +67,16 @@
 | Replay Buffer (`Save Clip`) | Auto-Scene Switcher & Remote Control API |
 | :---: | :---: |
 | ![Replay Buffer](./images/frame_2200.png) | ![Auto-Scene & Remote API](./images/frame_2420.png) |
+
+### Sorotan Update v1.6.4
+
+| Pro Audio Filters (OBS Expert Mode & `0.0 dB`) | Live Feed Pop-out Lock, Click-Through & Join Line |
+| :---: | :---: |
+| ![Pro Audio Expert](./images/v164_scene2_audio.png) | ![Live Feed Upgrade](./images/v164_scene4_livefeed.png) |
+
+| Mobile Web Remote QR & Local Plugins Manager | Upgrade v1.6.4 & Links |
+| :---: | :---: |
+| ![Mobile Remote & Plugins](./images/v164_scene6_remote.png) | ![Update v1.6.4](./images/v164_scene8_outro.png) |
 
 ---
 
