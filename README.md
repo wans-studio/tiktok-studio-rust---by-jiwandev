@@ -1,106 +1,94 @@
-# TikTok Studio Rust — by JiwanDev
+# TikTok Studio Rust — by jiwandev
 
-![TikTok Studio Rust — by JiwanDev](./images/vo_scene1.png)
+![TikTok Studio Rust — by jiwandev v1.6.5](./images/v165_scene1.png)
 
 > [!CAUTION]
 > Proyek independen (*unofficial client*) disediakan apa adanya (*"as is"*). Segala risiko penggunaan (termasuk kendala akun, siaran, atau data) ditanggung oleh pengguna. Tidak berafiliasi dengan TikTok atau ByteDance Ltd.
 
-**TikTok Studio Rust — by JiwanDev** adalah aplikasi desktop Windows 10/11 (x64) ringan untuk **live streaming** dan **rekaman (recording)** ke TikTok menggunakan **MediaSDK resmi (`v1.41.2`)** secara *headless*, dibalut antarmuka native **Rust (`eframe`/`egui`)** bergaya OBS Studio.
+**TikTok Studio Rust — by jiwandev** adalah aplikasi desktop Windows 10/11 (x64) ringan untuk **live streaming** dan **rekaman (recording)** ke TikTok menggunakan **MediaSDK resmi (`v1.41.2`)** secara *headless*, dibalut antarmuka native **Rust (`eframe`/`egui`)** bergaya OBS Studio — jauh lebih hemat CPU, GPU, dan RAM dibanding studio bawaan berbasis Electron penuh.
 
-**[Download Rilis Terbaru (Windows x64)](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases)** · **[Website JiwanDev](https://jiwandev.my.id)** · **[Support via SociaBuzz](https://sociabuzz.com/jiwanff/tribe)** · **[Changelog](./CHANGELOG.md)** · **[User Guide](./docs/USER_GUIDE.md)**
-
----
-
-## Unduh & Instalasi (`v1.6.4`)
-
-1. Buka halaman **[Releases](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases)** dan unduh **`TikTok-Studio-Rust-by-jiwandev-Setup.exe`** (`~10.30 MB`).
-2. Jalankan installer, pilih folder instalasi dan opsi shortcut, lalu klik **Install Now**.
-   - **Upgrade dari versi lama (`v1.6.3`):** cukup **timpa di folder instalasi lama** — **TikTok Engine (`.runtime`) dipakai ulang otomatis** (tidak perlu download ulang) dan akun login/scene di `.userdata` tetap aman.
-3. Buka **TikTok Studio Rust — by JiwanDev**. Untuk pengguna baru, klik **Download v1.41.2** pada popup **TikTok LIVE Engine Setup** untuk mengunduh *core* MediaSDK resmi TikTok secara otomatis (terverifikasi MD5 & Windows Authenticode).
-4. Login akun TikTok Anda melalui **QR Code** atau **Browser Login**, lalu mulai siaran.
-
-| File Installer | Versi | Ukuran | SHA256 |
-| :--- | :---: | :---: | :--- |
-| `TikTok-Studio-Rust-by-jiwandev-Setup.exe` | `v1.6.4` | 10.30 MB | `39DAC10524328377BA09BA45DBB416329231BF5C17D6E5D50FEC3C985BE0E5EE` |
+**[Download Rilis Terbaru v1.6.5](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases)** · **[Panduan Keamanan & Verifikasi SHA256](./SECURITY.md)** · **[Website jiwandev.my.id](https://jiwandev.my.id)** · **[Support via SociaBuzz](https://sociabuzz.com/jiwanff/tribe)**
 
 ---
 
-## Fitur Utama
+## Unduh & Instalasi (`v1.6.5`)
 
-### Studio & Siaran
-- **Native Rust UI + Headless MediaSDK (`v1.41.2`):** Jauh lebih ringan dari aplikasi Electron penuh, dengan penggunaan CPU & GPU ekstra rendah serta telemetri real-time di top bar.
-- **Dual Canvas Landscape (`16:9`) & Portrait (`9:16`):** Layout dan susunan layer terpisah untuk masing-masing orientasi dengan sinkronisasi audio mixer.
-- **Studio Mode:** Pisahkan layar **Preview** dan **Program** serta kirim perpindahan scene lewat transisi *Cut / Fade / Slide*.
-- **Sumber Visual Lengkap & Filter:** Display/Game/Window Capture, Camera, Browser Source, Media/Video, Text, Image, Color, Slideshow, Alert Box, LIVE Wishes, hingga **Mobile Casting (iOS AirPlay & Android Wireless/USB)**.
-- **1-Click Import & Export Scenes:** Migrasi langsung dari **OBS Studio**, **Streamlabs Desktop** (termasuk `.overlay`), atau backup JSON (dilengkapi redaksi token URL Browser Source saat ekspor).
+Tersedia dua pilihan paket resmi di halaman **[Releases](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases)** (termasuk file verifikasi `SHA256SUMS.txt` dan **`scrcpy v5.1` sudah terbundel siap pakai**):
 
-### Fitur Pro Kreator & Update Terbaru (`v1.6.4`)
-- **Pro Audio Filters (OBS Expert Mode) & Input `0.0 dB`:** Ketik angka dB presisi langsung di Audio Mixer & Properties, dilengkapi **Gain Filter**, **Noise Gate**, **Compressor Mode Simple & Expert** (Ratio, Threshold, Attack, Release, Makeup Gain + live **Gain Reduction meter**), **Limiter**, dan **Mic Hardware Boost**.
-- **Kamera Face Beauty & Webcam Frame:** Pengaturan *Skin Smooth*, *Brighten*, *Warmth*, *Detail Sharpen*, *Background Blur*, preset 1-klik (*Natural*, *Studio Glow*, *Soft Korean*, *Clean Sharp*), serta bentuk frame *Normal*, *Rounded*, dan *Circle*.
-- **Live Feed Pop-out Upgrade Total:** Fitur **Lock & Click-Through (`Ctrl+Shift+L`)**, **tetap tampil saat jendela utama di-minimize**, header 2 baris responsif anti-tumpang tindih, dan **baris Join terpisah di bawah** dengan komentar mengalir dari bawah ke atas.
-- **Clean Game Only (Emulator & `scrcpy`) + 1-Klik `scrcpy` & Capture Card Audio:** **Auto-Trim Frame** untuk memotong bingkai emulator/HP agar bersih hanya game, launcher **scrcpy (Android USB)** 1-klik di menu Tools, serta dropdown **Audio Monitoring** langsung untuk Capture Card HDMI.
-- **Mobile Web Remote (`/remote`) + QR Code:** Kontrol pindah scene, mute audio, record & replay langsung dari browser HP di jaringan Wi-Fi/LAN yang sama cukup scan QR Code.
-- **Local Plugins Manager (Sandbox Aman):** Pasang overlay HTML lokal, tema CSS Live Feed, dan preset Auto-Scene Switcher dari folder `plugins/` (anti path-traversal & memblokir `.dll`/`.exe`).
-- **In-App Update Checker:** Cek otomatis versi terbaru dari GitHub Releases saat startup atau lewat **Settings → About**, lengkap dengan notifikasi pill di Menu Bar.
-- **Replay Buffer, Audio Ducking, Multi-Track (`T1–T6`), Auto-Scene Switcher & Local TTS:** Semua fitur pro tetap hadir lengkap dan diperkuat dengan perbaikan refresh instan (`assetRev`) untuk source Text/Color/Image tanpa perlu Hide/Show.
+| Paket Rilis (`v1.6.5`) | Cocok Untuk | Ukuran | SHA256 |
+| :--- | :--- | :---: | :--- |
+| **`TikTok-Studio-Rust-by-jiwandev-Setup.exe`** | Instalasi normal + shortcut Desktop & Start Menu | `21.61 MB` | `7d2f4eff1090c5920cc2ee65abf5aca918e3df86196db783beddd69e84de4ccc` |
+| **`TikTok-Studio-Rust-by-jiwandev-v1.6.5-Portable.zip`** | Ekstrak & langsung jalankan (`TikTok-Studio-Rust-by-jiwandev.exe`), bebas installer | `16.66 MB` | `fc77ae63c52c2bb452e0358ee1f76c29be44daf145d4fe100c86a28afecf8ab6` |
+| **`SHA256SUMS.txt`** | Cek keaslian file resmi sebelum dijalankan | — | — |
 
-### Keamanan (Security Hardened)
-- Pembatasan navigasi HTTPS khusus domain resmi TikTok pada Browser Login & isolasi *sandbox* Browser Source.
-- Penegakan koneksi `wss://` (*fail-closed*) pada Live IM & Boost Feed.
-- Verifikasi Windows Authenticode sebelum menjalankan runtime/source eksternal dan penguncian path `System32` untuk utilitas sistem.
+### Langkah Pemasangan / Upgrade
+1. **Baru pertama kali install:**
+   - Jalankan `TikTok-Studio-Rust-by-jiwandev-Setup.exe` (atau ekstrak `Portable.zip` ke folder baru, misalnya `D:\TikTok Studio Rust\`).
+   - Buka **`TikTok-Studio-Rust-by-jiwandev.exe`**. Pada popup **TikTok LIVE Engine Setup**, klik **Download v1.41.2** untuk mengunduh *core* MediaSDK resmi TikTok secara otomatis (terverifikasi MD5 & Windows Authenticode).
+   - Login akun TikTok melalui **QR Code** atau **Browser Login**, lalu atur *Scene* & langsung LIVE.
+2. **Upgrade dari versi lama (`v1.6.4` / `v1.6.3`):**
+   - Jalankan Setup `v1.6.5` ke **folder instalasi lama** (atau timpa dengan isi `Portable.zip`).
+   - Installer otomatis mengganti binary lama ke `TikTok-Studio-Rust-by-jiwandev.exe` dan memperbarui shortcut.
+   - **TikTok Engine (`.runtime`) dipakai ulang otomatis** (tidak perlu download ulang) dan login/scene lama Anda di `.userdata` tetap aman.
+   - *(Opsional)* Sebelum upgrade besar, gunakan menu **Backup / Restore Profile (JSON)** di menu Scenes/Settings untuk cadangan profil.
 
----
-
-## Preview Tampilan
-
-### Main Workspace & Telemetri Ringan
-![Main Workspace](./images/frame_480.png)
-
-| Top Telemetry Bar (`CPU / GPU / FPS`) | Dual Mode `9:16` & Studio Mode |
-| :---: | :---: |
-| ![Telemetry Bar](./images/frame_700.png) | ![Dual Mode & Studio Mode](./images/frame_1080.png) |
-
-| Audio Mixer (`DUCK` & `T1–T6`) | Live Feed & Local Voice Alerts (TTS) |
-| :---: | :---: |
-| ![Audio Mixer](./images/frame_1480.png) | ![Live Feed TTS](./images/frame_1760.png) |
-
-| Replay Buffer (`Save Clip`) | Auto-Scene Switcher & Remote Control API |
-| :---: | :---: |
-| ![Replay Buffer](./images/frame_2200.png) | ![Auto-Scene & Remote API](./images/frame_2420.png) |
-
-### Sorotan Update v1.6.4
-
-| Pro Audio Filters (OBS Expert Mode & `0.0 dB`) | Live Feed Pop-out Lock, Click-Through & Join Line |
-| :---: | :---: |
-| ![Pro Audio Expert](./images/v164_scene2_audio.png) | ![Live Feed Upgrade](./images/v164_scene4_livefeed.png) |
-
-| Mobile Web Remote QR & Local Plugins Manager | Upgrade v1.6.4 & Links |
-| :---: | :---: |
-| ![Mobile Remote & Plugins](./images/v164_scene6_remote.png) | ![Update v1.6.4](./images/v164_scene8_outro.png) |
+> [!NOTE]
+> Jika Windows Defender atau salah satu antivirus di VirusTotal (`1/69`) menandai file EXE dengan label heuristik `!ml` (karena aplikasi independen belum memakai *code-signing certificate* berbayar), baca penjelasan lengkap dan cara cek hash keaslian file di **[SECURITY.md](./SECURITY.md)**.
 
 ---
 
-## Build from Source
+## Pembaruan Besar di `v1.6.5`
 
-Di Windows 10/11 x64, pastikan **Rust `1.88+`**, **Node.js `20+`**, dan **Windows SDK (MSVC)** sudah terpasang:
+### Perbaikan dari Laporan Komunitas
+- **Fix Chat Unicode (Simbol, Jepang, Korea, Jawa):** Penambahan *font fallback* (`Segoe UI`, `Yu Gothic UI`, `Malgun Gothic`, `Javanese Text`, `Segoe UI Symbol`) dan pembersihan *invisible variation selectors* sehingga nama penonton seperti `꧁ Huszzke ꧂` atau aksara non-Latin tidak lagi berubah menjadi kotak `□`.
+- **Fix Arah Scroll Live Feed & Pin Join Bar:** Komentar terbaru kini selalu muncul rapi di bawah (tepat di atas baris *Pinned Join* khusus penonton masuk), bukan terbalik atau ketutup header.
+- **Global Unlock Hotkey (`Ctrl+Shift+L`) & Tombol Darurat:** Membuka kunci *Click-Through* jendela pop-out Live Chat kapan saja dari luar aplikasi, plus tombol merah **Unlock Live Chat** di Menu Bar.
+- **Fix Preview Dual Monitor Hitam & Patah-Patah:** Menjaga *refresh rate* preview tetap mulus `~30 FPS` saat monitor kedua menampilkan jendela Studio meski fokus PC sedang berada di game fullscreen.
+- **Fix Edit Mode Portrait (`9:16`):** Dual Canvas Portrait kini memiliki preview, *drag*, resize, dan properti yang tersimpan terpisah penuh dari Landscape — dilengkapi **edge-snapping**, auto-fit overlay fullscreen, serta tombol 1-klik **`Top`**, **`Mid`**, **`Bot`**, dan **`Auto Portrait`**.
+- **Fix Suara Kecil Saat Penonton Pilih `720p` (Broadcast Loudness):** Tambahan *Auto Makeup Gain*, preset **`TikTok Broadcast Loud`**, limiter **`-1.5 dB`**, dan *headroom* hingga **8× (`+18 dB`)** agar volume live tetap padat dan lantang di semua resolusi.
+- **Window Capture `BitBlt (No Yellow Border)` & OBS Virtual Cam `30 FPS`:** Opsi menangkap jendela aplikasi tanpa bingkai kuning Windows, tombol pindah cepat ke Display Capture bila jendela blank, serta output & input OBS Virtual Camera Portrait `720×1280` / `1080×1920 @ 30 FPS`.
 
-```powershell
-Set-Location tiktok-studio-rust
-.\scripts\build_setup.ps1
-```
+### Fitur Baru Kreator `v1.6.5`
+- **Dual Canvas LIVE (`16:9` Landscape + `9:16` Portrait Bersamaan):** Siarkan dua orientasi sekaligus dalam satu kali jalan, lengkap dengan tombol 1-klik **`Copy Landscape → Portrait`** dan *safe fallback*.
+- **`Phone Camera (USB)` — `scrcpy v5.1` Sudah Terbundel!** Colok kabel USB HP Android (tanpa root, aktifkan USB Debugging) → langsung pilih lensa Belakang/Depan, resolusi, FPS, rotasi, mirror, hingga Mic HP via USB — **tidak perlu download atau atur path scrcpy manual lagi**. Tersedia juga tab **Direct USB Webcam** untuk Android 14+ (mode Webcam USB) dan iPhone (Camo/EpocCam).
+- **Capture Card Dedicated Source (HDMI USB):** Sumber khusus untuk Elgato / AVerMedia / USB HDMI Capture Card dengan opsi **`Auto-Link Audio HDMI`** otomatis ke Audio Mixer.
+- **Built-in Soundboard Dock:** **12 preset SFX bawaan bebas hak cipta** + slot pad custom (`.wav`, `.mp3`, `.ogg`, `.flac`), dapat dipicu lewat Hotkey PC maupun **Web Remote dari HP (`/remote`)**.
+- **Camera Face Effects, Warp & AR Stickers:** Pengaturan **Lighting Glow**, filter bentuk wajah (**Elongate / Muka Lonjong**, tirus), kacamata & stiker **AR** yang mengikuti wajah (aktifkan *Face AR Pack* 1-klik di Extension Hub).
+- **Built-in DAW Audio Receiver (`ReaStream` UDP `58775`):** Hubungkan audio stereo dari **FL Studio**, **REAPER**, Ableton, atau Cubase ASIO langsung ke Audio Mixer tanpa perlu membuka OBS atau memasang VB-Cable.
+- **Counter & Timer 1-Klik + Full Resolusi `144p–1080p`:** Sumber instan `WINSTRIKE: 0`, Countdown, dan Stopwatch (terupdate otomatis di layar tanpa perlu Hide/Show), plus pilihan kualitas lengkap `144p`, `360p`, `480p`, `720p`, hingga `1080p`.
 
-Installer single-file akan dihasilkan di `target\release\TikTok-Studio-Rust-by-jiwandev-Setup.exe`. Untuk panduan kontribusi dan keamanan, lihat **[CONTRIBUTING.md](./CONTRIBUTING.md)** dan **[SECURITY.md](./SECURITY.md)**.
+---
+
+## Galeri Showcase `v1.6.5`
+
+| Fix Chat Unicode, Scroll & Dual Monitor `30 FPS` | Portrait `9:16` Presisi, Audio `720p` Lantang & `BitBlt` |
+| :---: | :---: |
+| ![Chat Unicode & Dual Monitor](./images/v165_scene2.png) | ![Portrait Auto-Fit & Loudness](./images/v165_scene3.png) |
+
+| Dual Canvas LIVE, Kamera HP USB & Capture Card HDMI | Soundboard 12 SFX, Face AR & Counter `144p–1080p` |
+| :---: | :---: |
+| ![Dual Canvas & Phone Camera USB](./images/v165_scene4.png) | ![Soundboard & Face AR](./images/v165_scene5.png) |
+
+| Penerima Audio DAW Bawaan (`ReaStream UDP 58775`) | Transparansi Keamanan & Unduh Resmi |
+| :---: | :---: |
+| ![DAW ReaStream UDP 58775](./images/v165_scene6.png) | ![Security & Download CTA](./images/v165_scene7.png) |
 
 ---
 
 ## Dukungan & Kontak
 
-- **Website / Portfolio:** [jiwandev.my.id](https://jiwandev.my.id)
+- **Download Releases:** [github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases)
+- **Website Resmi:** [jiwandev.my.id](https://jiwandev.my.id)
 - **Dukung Pengembangan:** [sociabuzz.com/jiwanff/tribe](https://sociabuzz.com/jiwanff/tribe)
-- **Releases:** [github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases)
 
 ---
 
-## Lisensi & Atribusi
+## Lisensi & Library Pihak Ketiga
 
-Proyek ini berlisensi **[GPL-3.0-only](./LICENSE)** dengan preservasi catatan hukum dan atribusi penulis asli (`hayzeedsukacuking`) sesuai **GPL-3.0 Section 7(b)** pada file `NOTICE`. Untuk inventaris modul protokol lokal, lihat **[docs/PROVENANCE.md](./docs/PROVENANCE.md)**.
+| Komponen / Library | Lisensi | Keterangan |
+| :--- | :--- | :--- |
+| **TikTok Studio Rust — by jiwandev** | `GNU GPL v3.0 (GPL-3.0-only)` | Kode sumber terbuka (berbasis *fork* `hayzeedsukacuking/tiktok-studio-lite` sesuai preservasi atribusi GPL-3.0 Section 7(b) di `NOTICE`) |
+| **scrcpy v5.1 & Android `adb`** | `Apache-2.0` | Bundel resmi Genymobile untuk kamera HP USB & screen mirroring |
+| **SDL3, FFmpeg, libusb** | `zlib / LGPL / GPL` | Library media & USB runtime bawaan paket `scrcpy` |
+| **egui / eframe, crc32fast, qrcode** | `MIT / Apache-2.0` | Antarmuka native Rust & utilitas inti |
+| **protobufjs** | `BSD-3-Clause` | Serialisasi IPC bridge |
