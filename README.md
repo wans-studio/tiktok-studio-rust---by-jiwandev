@@ -32,8 +32,18 @@ Tersedia dua pilihan paket resmi di halaman **[Releases](https://github.com/wans
    - **TikTok Engine (`.runtime`) dipakai ulang otomatis** (tidak perlu download ulang) dan login/scene lama Anda di `.userdata` tetap aman.
    - *(Opsional)* Sebelum upgrade besar, gunakan menu **Backup / Restore Profile (JSON)** di menu Scenes/Settings untuk cadangan profil.
 
-> [!NOTE]
-> Jika Windows Defender atau salah satu antivirus di VirusTotal (`1/69`) menandai file EXE dengan label heuristik `!ml` (karena aplikasi independen belum memakai *code-signing certificate* berbayar), baca penjelasan lengkap dan cara cek hash keaslian file di **[SECURITY.md](./SECURITY.md)**.
+> [!TIP]
+> **100% Bersih di VirusTotal (`v1.6.5`):** Hasil pemindaian resmi menunjukkan **0/69 deteksi** pada `Setup.exe`, **0/63 deteksi** pada `Portable.zip`, dan **0/68 deteksi** pada `TikTok-Studio-Rust-by-jiwandev.exe`. Lihat bukti scan & cara verifikasi SHA256 di **[SECURITY.md](./SECURITY.md)**.
+
+### Hasil Scan VirusTotal (`v1.6.5` — 0 Deteksi)
+
+| `TikTok-Studio-Rust-by-jiwandev-Setup.exe` (`0/69`) | `TikTok-Studio-Rust-by-jiwandev-v1.6.5-Portable.zip` (`0/63`) |
+| :---: | :---: |
+| [![VirusTotal Setup 0/69](./images/vt_v165_setup.png)](https://www.virustotal.com/gui/file/7d2f4eff1090c5920cc2ee65abf5aca918e3df86196db783beddd69e84de4ccc) | [![VirusTotal Portable 0/63](./images/vt_v165_portable.png)](https://www.virustotal.com/gui/file/fc77ae63c52c2bb452e0358ee1f76c29be44daf145d4fe100c86a28afecf8ab6) |
+
+| `TikTok-Studio-Rust-by-jiwandev.exe` (`0/68`) |
+| :---: |
+| [![VirusTotal App EXE 0/68](./images/vt_v165_exe.png)](https://www.virustotal.com/gui/file/9fa121609486137a706c26a5e76a8e5b2d50fba8ea7e88df681c9f340784089d) |
 
 ---
 

@@ -4,20 +4,29 @@ Dokumen ini menjelaskan keamanan file rilis, klarifikasi hasil pemindaian antivi
 
 ---
 
-## 1. Klarifikasi VirusTotal (`1/69` False Positive Defender `!ml`)
+## 1. Hasil Scan VirusTotal Resmi (`v1.6.5` — 0 Deteksi / 100% Bersih)
 
-Sebagian pengguna melaporkan munculnya `1/69` deteksi dari mesin **Microsoft** dengan label **`Trojan:Win32/Wacatac.B!ml`** saat memindai installer `.exe` di VirusTotal, sementara **68 dari 69 antivirus lainnya** (AhnLab, Avast, AVG, BitDefender, ClamAV, CrowdStrike, ESET, Kaspersky, dll.) menyatakan **Undetected / Bersih**.
+Ketiga berkas rilis resmi **`v1.6.5`** sudah dipindai di **VirusTotal** dan dinyatakan **0 deteksi (100% bersih)** di seluruh mesin antivirus:
 
-### Mengapa ini terjadi?
-- Akhiran **`!ml`** pada Microsoft Defender berarti **Machine Learning heuristic** (tebakan otomatis AI/heuristik), bukan tanda tangan virus nyata.
-- Binary yang dikompilasi mandiri dengan **Rust** + *embedded payload installer* tanpa **EV Code-Signing Certificate** berbayar (sertifikat berbayar tahunan) sangat sering terkena *false positive* `Wacatac.B!ml` pada rilis baru.
-- **Tidak ada kode berbahaya, pencuri data, atau backdoor** di dalam aplikasi ini.
+| Berkas (`v1.6.5`) | Hasil VirusTotal | Ukuran | Link Laporan VirusTotal |
+| :--- | :---: | :---: | :--- |
+| **`TikTok-Studio-Rust-by-jiwandev-Setup.exe`** | **0 / 69 Clean** | `21.61 MB` | [Lihat di VirusTotal](https://www.virustotal.com/gui/file/7d2f4eff1090c5920cc2ee65abf5aca918e3df86196db783beddd69e84de4ccc) |
+| **`TikTok-Studio-Rust-by-jiwandev-v1.6.5-Portable.zip`** | **0 / 63 Clean** | `16.66 MB` | [Lihat di VirusTotal](https://www.virustotal.com/gui/file/fc77ae63c52c2bb452e0358ee1f76c29be44daf145d4fe100c86a28afecf8ab6) |
+| **`TikTok-Studio-Rust-by-jiwandev.exe`** | **0 / 68 Clean** | `13.41 MB` | [Lihat di VirusTotal](https://www.virustotal.com/gui/file/9fa121609486137a706c26a5e76a8e5b2d50fba8ea7e88df681c9f340784089d) |
 
-### Solusi untuk Pengguna:
-1. Jika PC Anda atau antivirus memblokir file `Setup.exe`, **gunakan versi Portable ZIP**:
-   - **`TikTok-Studio-Rust-by-jiwandev-v1.6.5-Portable.zip`**
-   - Cukup ekstrak ke folder mana saja lalu jalankan `TikTok-Studio-Rust-by-jiwandev.exe` langsung.
-2. Selalu pastikan file berasal dari halaman **[GitHub Releases resmi](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases)** dan cocokkan hash `SHA256`-nya (lihat bagian di bawah).
+### Bukti Screenshot Scan VirusTotal (`v1.6.5`)
+
+**1. Installer (`TikTok-Studio-Rust-by-jiwandev-Setup.exe` — `0 / 69`):**
+![VirusTotal Setup 0/69](./images/vt_v165_setup.png)
+
+**2. Portable ZIP (`TikTok-Studio-Rust-by-jiwandev-v1.6.5-Portable.zip` — `0 / 63`):**
+![VirusTotal Portable 0/63](./images/vt_v165_portable.png)
+
+**3. Binary Aplikasi Utama (`TikTok-Studio-Rust-by-jiwandev.exe` — `0 / 68`):**
+![VirusTotal App EXE 0/68](./images/vt_v165_exe.png)
+
+> [!NOTE]
+> **Catatan soal versi lama (`v1.6.4`) / heuristik `!ml`:** Pada versi sebelumnya sempat muncul `1/69` *false positive* heuristik Microsoft Defender (`Trojan:Win32/Wacatac.B!ml`) karena aplikasi independen belum memakai *code-signing certificate* berbayar. Pada **`v1.6.5`**, seluruh paket rilis (`Setup.exe`, `Portable.zip`, dan `TikTok-Studio-Rust-by-jiwandev.exe`) sudah **0 deteksi bersih di VirusTotal**. Jika suatu saat Windows SmartScreen menampilkan peringatan *"Unknown publisher"*, itu wajar untuk aplikasi indie tanpa sertifikat berbayar — pastikan saja hash `SHA256` cocok dengan tabel resmi di bawah.
 
 ---
 
