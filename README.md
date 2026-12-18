@@ -1,5 +1,7 @@
 # TikTok Studio Rust — by jiwandev
 
+![Cover pembaruan TikTok Studio Rust v1.6.6](./assets/screenshots/v166-cover.png)
+
 ## Pratinjau kandidat v1.6.6
 
 v1.6.6 adalah kandidat uji untuk Windows. Bagian unduhan dan verifikasi di bawah tetap merujuk pada rilis publik v1.6.5.
@@ -14,14 +16,12 @@ v1.6.6 adalah kandidat uji untuk Windows. Bagian unduhan dan verifikasi di bawah
 
 [Lapor bug atau usul fitur di Discord JiwanDev](https://discord.gg/KWKkHEZ6Fr)
 
-![TikTok Studio Rust — by jiwandev v1.6.5](./images/v165_scene1.png)
-
 > [!CAUTION]
 > Proyek independen (*unofficial client*) disediakan apa adanya (*"as is"*). Segala risiko penggunaan (termasuk kendala akun, siaran, atau data) ditanggung oleh pengguna. Tidak berafiliasi dengan TikTok atau ByteDance Ltd.
 
 **TikTok Studio Rust — by jiwandev** adalah aplikasi desktop Windows 10/11 (x64) ringan untuk **live streaming** dan **rekaman (recording)** ke TikTok menggunakan **MediaSDK resmi (`v1.41.2`)** secara *headless*, dibalut antarmuka native **Rust (`eframe`/`egui`)** bergaya OBS Studio — jauh lebih hemat CPU, GPU, dan RAM dibanding studio bawaan berbasis Electron penuh.
 
-**[Download Rilis Terbaru v1.6.5](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases)** · **[Panduan Keamanan & Verifikasi SHA256](./SECURITY.md)** · **[Website jiwandev.my.id](https://jiwandev.my.id)** · **[Support via SociaBuzz](https://sociabuzz.com/jiwanff/tribe)**
+**[Unduh rilis publik v1.6.5](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases)** · **[Panduan Keamanan & Verifikasi SHA256](./SECURITY.md)** · **[Website jiwandev.my.id](https://jiwandev.my.id)** · **[Support via SociaBuzz](https://sociabuzz.com/jiwanff/tribe)**
 
 ---
 
@@ -83,7 +83,8 @@ Tersedia dua pilihan paket resmi di halaman **[Releases](https://github.com/wans
 
 ---
 
-## Galeri Showcase `v1.6.5`
+<details>
+<summary>Arsip galeri v1.6.5</summary>
 
 | Fix Chat Unicode, Scroll & Dual Monitor `30 FPS` | Portrait `9:16` Presisi, Audio `720p` Lantang & `BitBlt` |
 | :---: | :---: |
@@ -98,6 +99,9 @@ Tersedia dua pilihan paket resmi di halaman **[Releases](https://github.com/wans
 | ![DAW ReaStream UDP 58775](./images/v165_scene6.png) | ![Security & Download CTA](./images/v165_scene7.png) |
 
 ---
+
+</details>
+
 
 ## Dukungan & Kontak
 
