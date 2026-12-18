@@ -6,6 +6,8 @@
 
 v1.6.6 adalah kandidat uji untuk Windows. Bagian unduhan dan verifikasi di bawah tetap merujuk pada rilis publik v1.6.5.
 
+[SHA256SUMS.txt untuk paket kandidat v1.6.6](./docs/v1.6.6/SHA256SUMS.txt)
+
 - **Welcome dan Skala UI** · Pilih Bahasa Indonesia atau English dan skala 100%, 110%, 125%, atau 150%. Pengaturan bisa diubah juga dari Settings → General. Tarik pojok kanan bawah Settings untuk mengatur ukuran jendelanya.
 - **Dual Canvas dan Studio Mode** · Aktifkan Dual Canvas dari kartu Scenes. Studio Mode tersedia di Controls dan memberi ruang untuk Preview dan Program.
 - **Navigasi dan Capture Card** · Kedua bahasa memakai satu dropdown utama. LIVE Widgets memuat aksi langsung, dan Extension Hub punya tombol sendiri. Capture Card menjaga rasio frame saat engine melaporkan perubahan ukuran.
