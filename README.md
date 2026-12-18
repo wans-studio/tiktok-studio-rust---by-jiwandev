@@ -7,19 +7,19 @@
 
 **TikTok Studio Rust — by jiwandev** adalah aplikasi desktop Windows 10/11 (x64) ringan untuk **live streaming** dan **rekaman (recording)** ke TikTok menggunakan **MediaSDK resmi (`v1.41.2`)** secara *headless*, dibalut antarmuka native **Rust (`eframe`/`egui`)** bergaya OBS Studio dengan pratinjau landscape dan portrait.
 
-**[Unduh v1.6.6](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases/tag/v1.6.6)** · **[Panduan Keamanan & Verifikasi SHA256](./SECURITY.md)** · **[Website jiwandev.my.id](https://jiwandev.my.id)** · **[Support via SociaBuzz](https://sociabuzz.com/jiwanff/tribe)**
+**[Unduh v1.6.6](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases/tag/1.6.6)** · **[Panduan Keamanan & Verifikasi SHA256](./SECURITY.md)** · **[Website jiwandev.my.id](https://jiwandev.my.id)** · **[Support via SociaBuzz](https://sociabuzz.com/jiwanff/tribe)**
 
 ---
 
 ## Unduh & Instalasi (`v1.6.6`)
 
-Pilih installer atau ZIP portable di [GitHub Releases v1.6.6](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases/tag/v1.6.6). Tautan langsung aktif setelah aset rilis tersedia.
+Pilih installer atau ZIP portable di [GitHub Releases v1.6.6](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases/tag/1.6.6). Tautan langsung aktif setelah aset rilis tersedia.
 
 | Paket Rilis | Cocok Untuk | Ukuran | SHA-256 |
 | :--- | :--- | :---: | :--- |
-| **[Installer Windows](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases/download/v1.6.6/TikTok-Studio-Rust-by-jiwandev-v1.6.6-Setup.exe)** | Instalasi normal dengan shortcut | 25,93 MiB | `7ddc99adb583ad84498df5a3eb4acfda7610dbe68d1c5aa32b2f66900b72b67e` |
-| **[Portable ZIP](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases/download/v1.6.6/TikTok-Studio-Rust-by-jiwandev-v1.6.6-Portable.zip)** | Ekstrak dan jalankan aplikasi | 20,98 MiB | `215fd762cd3c28e811d21a0d9ad43c0d9a5ba90a6cddbf2482c8180f35e028ab` |
-| **[SHA256SUMS.txt](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases/download/v1.6.6/SHA256SUMS.txt)** | Verifikasi unduhan | 332 B | `2c9603aedee4fd4b23bc9dc52c7df93dbdb89472826465702c2c34295e2e10b8` |
+| **[Installer Windows](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases/download/1.6.6/TikTok-Studio-Rust-by-jiwandev-v1.6.6-Setup.exe)** | Instalasi normal dengan shortcut | 25,93 MiB | `7ddc99adb583ad84498df5a3eb4acfda7610dbe68d1c5aa32b2f66900b72b67e` |
+| **[Portable ZIP](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases/download/1.6.6/TikTok-Studio-Rust-by-jiwandev-v1.6.6-Portable.zip)** | Ekstrak dan jalankan aplikasi | 20,98 MiB | `215fd762cd3c28e811d21a0d9ad43c0d9a5ba90a6cddbf2482c8180f35e028ab` |
+| **[SHA256SUMS.txt](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases/download/1.6.6/SHA256SUMS.txt)** | Verifikasi unduhan | 332 B | `2c9603aedee4fd4b23bc9dc52c7df93dbdb89472826465702c2c34295e2e10b8` |
 
 ### Langkah Pemasangan / Upgrade
 

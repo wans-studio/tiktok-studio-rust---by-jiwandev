@@ -20,7 +20,7 @@ Angka berikut berasal dari tangkapan layar hasil pemindaian yang diberikan untuk
 
 ## Verifikasi SHA-256
 
-Unduh paket dan file checksum dari [rilis v1.6.6](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases/tag/v1.6.6). Gunakan daftar checksum untuk versi paket yang diunduh. Tiga baris checksum build v1.6.6 adalah:
+Unduh paket dan file checksum dari [rilis v1.6.6](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases/tag/1.6.6). Gunakan daftar checksum untuk versi paket yang diunduh. Tiga baris checksum build v1.6.6 adalah:
 
 ```text
 271a24e070f4774c93534bb66c211bfa799220a0eaab2345004134a487cb3eaf  TikTok-Studio-Rust-by-jiwandev.exe
