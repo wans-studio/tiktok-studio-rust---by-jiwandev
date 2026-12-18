@@ -1,82 +1,38 @@
-# Panduan Keamanan & Verifikasi Pengguna (`v1.6.5`)
+# Keamanan dan verifikasi unduhan
 
-Dokumen ini menjelaskan keamanan file rilis, klarifikasi hasil pemindaian antivirus (VirusTotal), cara memeriksa keaslian unduhan menggunakan `SHA256`, serta mekanisme perlindungan akun & data pengguna pada **TikTok Studio Rust — by jiwandev**.
+## Hasil VirusTotal v1.6.6
 
----
+Angka berikut berasal dari tangkapan layar hasil pemindaian yang diberikan untuk berkas dengan SHA-256 tersebut. Hasil pemindaian berlaku untuk berkas yang hash-nya cocok dan dapat berubah saat laporan diperbarui.
 
-## 1. Hasil Scan VirusTotal Resmi (`v1.6.5` — 0 Deteksi / 100% Bersih)
+| Berkas | Deteksi pada laporan | Ukuran | Laporan |
+| --- | --- | --- | --- |
+| `TikTok-Studio-Rust-by-jiwandev-v1.6.6-Setup.exe` | 0/60 | 25,93 MiB | [Installer Windows](https://www.virustotal.com/gui/file/7ddc99adb583ad84498df5a3eb4acfda7610dbe68d1c5aa32b2f66900b72b67e) |
+| `TikTok-Studio-Rust-by-jiwandev-v1.6.6-Portable.zip` | 0/67 | 20,98 MiB | [Portable ZIP](https://www.virustotal.com/gui/file/215fd762cd3c28e811d21a0d9ad43c0d9a5ba90a6cddbf2482c8180f35e028ab) |
+| `SHA256SUMS.txt` | 0/60 | 332 B | [File checksum](https://www.virustotal.com/gui/file/2c9603aedee4fd4b23bc9dc52c7df93dbdb89472826465702c2c34295e2e10b8) |
 
-Ketiga berkas rilis resmi **`v1.6.5`** sudah dipindai di **VirusTotal** dan dinyatakan **0 deteksi (100% bersih)** di seluruh mesin antivirus:
+## Verifikasi SHA-256
 
-| Berkas (`v1.6.5`) | Hasil VirusTotal | Ukuran | Link Laporan VirusTotal |
-| :--- | :---: | :---: | :--- |
-| **`TikTok-Studio-Rust-by-jiwandev-Setup.exe`** | **0 / 69 Clean** | `21.61 MB` | [Lihat di VirusTotal](https://www.virustotal.com/gui/file/7d2f4eff1090c5920cc2ee65abf5aca918e3df86196db783beddd69e84de4ccc) |
-| **`TikTok-Studio-Rust-by-jiwandev-v1.6.5-Portable.zip`** | **0 / 63 Clean** | `16.66 MB` | [Lihat di VirusTotal](https://www.virustotal.com/gui/file/fc77ae63c52c2bb452e0358ee1f76c29be44daf145d4fe100c86a28afecf8ab6) |
-| **`TikTok-Studio-Rust-by-jiwandev.exe`** | **0 / 68 Clean** | `13.41 MB` | [Lihat di VirusTotal](https://www.virustotal.com/gui/file/9fa121609486137a706c26a5e76a8e5b2d50fba8ea7e88df681c9f340784089d) |
+Unduh paket dan file checksum dari [GitHub Releases](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases). Gunakan daftar checksum untuk versi paket yang diunduh. Tiga baris checksum build v1.6.6 adalah:
 
-### Bukti Screenshot Scan VirusTotal (`v1.6.5`)
-
-**1. Installer (`TikTok-Studio-Rust-by-jiwandev-Setup.exe` — `0 / 69`):**
-![VirusTotal Setup 0/69](./images/vt_v165_setup.png)
-
-**2. Portable ZIP (`TikTok-Studio-Rust-by-jiwandev-v1.6.5-Portable.zip` — `0 / 63`):**
-![VirusTotal Portable 0/63](./images/vt_v165_portable.png)
-
-**3. Binary Aplikasi Utama (`TikTok-Studio-Rust-by-jiwandev.exe` — `0 / 68`):**
-![VirusTotal App EXE 0/68](./images/vt_v165_exe.png)
-
-> [!NOTE]
-> **Catatan soal versi lama (`v1.6.4`) / heuristik `!ml`:** Pada versi sebelumnya sempat muncul `1/69` *false positive* heuristik Microsoft Defender (`Trojan:Win32/Wacatac.B!ml`) karena aplikasi independen belum memakai *code-signing certificate* berbayar. Pada **`v1.6.5`**, seluruh paket rilis (`Setup.exe`, `Portable.zip`, dan `TikTok-Studio-Rust-by-jiwandev.exe`) sudah **0 deteksi bersih di VirusTotal**. Jika suatu saat Windows SmartScreen menampilkan peringatan *"Unknown publisher"*, itu wajar untuk aplikasi indie tanpa sertifikat berbayar — pastikan saja hash `SHA256` cocok dengan tabel resmi di bawah.
-
----
-
-## 2. Verifikasi Keaslian File (`SHA256SUMS.txt`)
-
-Sebelum menjalankan installer atau ekstrak ZIP, Anda bisa memastikan file tidak rusak dan tidak dimodifikasi pihak ketiga dengan PowerShell Windows:
-
-```powershell
-Get-FileHash ".\TikTok-Studio-Rust-by-jiwandev-Setup.exe" -Algorithm SHA256
-Get-FileHash ".\TikTok-Studio-Rust-by-jiwandev-v1.6.5-Portable.zip" -Algorithm SHA256
+```text
+271a24e070f4774c93534bb66c211bfa799220a0eaab2345004134a487cb3eaf  TikTok-Studio-Rust-by-jiwandev.exe
+7ddc99adb583ad84498df5a3eb4acfda7610dbe68d1c5aa32b2f66900b72b67e  TikTok-Studio-Rust-by-jiwandev-v1.6.6-Setup.exe
+215fd762cd3c28e811d21a0d9ad43c0d9a5ba90a6cddbf2482c8180f35e028ab  TikTok-Studio-Rust-by-jiwandev-v1.6.6-Portable.zip
 ```
 
-Cocokkan hasilnya dengan daftar resmi **`v1.6.5`**:
+Hash file `SHA256SUMS.txt` yang terlihat di laporan adalah `2c9603aedee4fd4b23bc9dc52c7df93dbdb89472826465702c2c34295e2e10b8`.
 
-| Nama File | Ukuran | SHA256 Resmi (`v1.6.5`) |
-| :--- | :---: | :--- |
-| `TikTok-Studio-Rust-by-jiwandev-Setup.exe` | `21.61 MB` | `7d2f4eff1090c5920cc2ee65abf5aca918e3df86196db783beddd69e84de4ccc` |
-| `TikTok-Studio-Rust-by-jiwandev-v1.6.5-Portable.zip` | `16.66 MB` | `fc77ae63c52c2bb452e0358ee1f76c29be44daf145d4fe100c86a28afecf8ab6` |
+Jalankan perintah ini di PowerShell dari folder unduhan, lalu cocokkan hasilnya dengan daftar untuk versi yang sama.
 
-*(Jika angka hash yang muncul berbeda walau 1 karakter, **jangan jalankan file tersebut** — unduh ulang hanya dari GitHub Releases resmi.)*
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\TikTok-Studio-Rust-by-jiwandev-v1.6.6-Setup.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\TikTok-Studio-Rust-by-jiwandev-v1.6.6-Portable.zip'
+```
 
----
+Jika hash berbeda, unduh ulang paket yang sesuai sebelum menjalankannya.
 
-## 3. Keamanan Akun, Koneksi & Privasi
+## Pelaporan keamanan
 
-- **Tidak Mengumpulkan Data ke Server Pihak Ketiga:** Aplikasi bekerja 100% lokal di PC Anda. Login akun TikTok, cookie sesi, dan konfigurasi scene disimpan hanya di folder `.userdata` lokal pada komputer Anda.
-- **Browser Login Khusus Domain Resmi TikTok:** Jendela **Browser Login** memblokir navigasi/redirect ke luar domain `https://` resmi TikTok & Passport, dengan `contextIsolation: true`, `nodeIntegration: false`, dan `sandbox: true`.
-- **Koneksi LIVE Terenkripsi (`wss://` Fail-Closed):** Koneksi komentar, gift, dan stats LIVE mewajibkan WebSocket aman `wss://` dan menolak koneksi teks biasa `ws://`.
-- **Verifikasi Engine MediaSDK TikTok:** Ketika mengunduh TikTok Engine (`v1.41.2`) dari CDN resmi TikTok, setiap `.exe` dan `.dll` dicek menggunakan manifest **MD5** dan tanda tangan digital **Windows Authenticode (`WinVerifyTrust`)** publisher TikTok/ByteDance/Microsoft sebelum dijalankan.
-- **Bundel `scrcpy v5.1` Asli Tanpa Modifikasi:** File `tools/scrcpy/` diambil langsung dari rilis resmi `Genymobile/scrcpy` v5.1 (open-source Apache-2.0).
-- **Backup Profile Aman (`Redaksi Token`):** Saat mengekspor *Scene / Profile Backup JSON*, parameter rahasia (*stream key*, query token URL Browser Source, *auth token*) otomatis disensor/diredaksi secara default agar aman jika dibagikan ke teman.
+Laporkan dugaan kebocoran token, masalah autentikasi, atau celah keamanan secara privat. Sertakan versi aplikasi, langkah reproduksi, dan dampaknya. Hapus token, cookie, dan stream key dari lampiran. [Laporkan kerentanan melalui GitHub Security Advisories](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/security/advisories/new)
 
----
-
-## 4. Tips Keamanan Saat Menggunakan Aplikasi
-
-1. **Jangan jalankan aplikasi sebagai Administrator (*Run as Administrator*)** kecuali benar-benar diperlukan oleh game tertentu, agar isolasi proses Windows tetap terjaga.
-2. **Hati-hati saat memasang URL Browser Source & Plugin Lokal:** Gunakan hanya URL overlay terpercaya (Saweria, SociaBuzz, StreamElements, dll.) dan plugin `.html`/`.css`/`.json` dari sumber terpercaya (Local Plugins Manager otomatis memblokir file `.exe` dan `.dll`).
-3. **Mobile Web Remote (`/remote`) & DAW ReaStream:** Jika mengaktifkan mode **LAN (`0.0.0.0`)** untuk kontrol dari HP, pastikan berada di jaringan Wi-Fi pribadi yang aman dan jangan bagikan **Auth Token** Anda.
-
----
-
-## 5. Versi Didukung & Pelaporan Celah Keamanan
-
-| Versi | Status Dukungan |
-| :---: | :--- |
-| `1.6.5` (Terbaru) | Aktif didukung (keamanan & perbaikan bug) |
-| `1.6.4` | Disarankan upgrade ke `v1.6.5` |
-| `< 1.6.4` | Tidak didukung lagi |
-
-Jika Anda menemukan celah keamanan (misalnya kebocoran token, *sandbox bypass*, atau masalah autentikasi):
-- **Mohon jangan membuka GitHub Issue publik.**
-- Laporkan secara privat melalui fitur **GitHub Security Advisories** (**Security → Advisories → Report a vulnerability**) di repositori **[wans-studio/tiktok-studio-rust---by-jiwandev](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/security)** dengan rincian versi aplikasi, langkah reproduksi, dan dampaknya.
+Untuk bug umum atau usulan fitur, gunakan [Discord JiwanDev](https://discord.gg/KWKkHEZ6Fr).
