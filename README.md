@@ -88,7 +88,7 @@ Pilih installer atau ZIP portable di [GitHub Releases v1.6.6](https://github.com
 
 | Komponen / Library | Lisensi | Keterangan |
 | :--- | :--- | :--- |
-| **TikTok Studio Rust — by jiwandev** | `GNU GPL v3.0 (GPL-3.0-only)` | Kode sumber terbuka (berbasis *fork* `[hayzeedsukacuking/tiktok-studio-lite](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev` dengan atribusi kepada proyek asal) |
+| **TikTok Studio Rust — by jiwandev** | `GNU GPL v3.0 (GPL-3.0-only)` | Kode sumber terbuka (berbasis *fork* `https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases` dengan atribusi kepada proyek asal) |
 | **scrcpy v5.1 & Android `adb`** | `Apache-2.0` | Bundel resmi Genymobile untuk kamera HP USB & screen mirroring |
 | **SDL3, FFmpeg, libusb** | `zlib / LGPL / GPL` | Library media & USB runtime bawaan paket `scrcpy` |
 | **egui / eframe, crc32fast, qrcode** | `MIT / Apache-2.0` | Antarmuka native Rust & utilitas inti |
