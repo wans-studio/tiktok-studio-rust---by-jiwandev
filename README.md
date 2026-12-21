@@ -131,7 +131,7 @@ Berdasarkan hasil audit laporan pengguna dan pengujian di hasil audit & pengujia
 
 | Komponen / Library | Lisensi | Keterangan |
 | :--- | :--- | :--- |
-| **TikTok Studio Rust — by jiwandev** | `GNU GPL v3.0 (GPL-3.0-only)` | Turunan dari `hayzeedsukacuking/tiktok-studio-lite` (`GPL-3.0-only`). |
+| **TikTok Studio Rust — by jiwandev** | `GNU GPL v3.0 (GPL-3.0-only)` | Turunan dari  (`GPL-3.0-only`). |
 | **scrcpy v5.1 & Android `adb`** | `Apache-2.0` | Bundel resmi Genymobile untuk kamera HP USB & screen mirroring |
 | **SDL3, FFmpeg, libusb** | `zlib / LGPL / GPL` | Library media & USB runtime bawaan paket `scrcpy` |
 | **egui / eframe, crc32fast, qrcode** | `MIT / Apache-2.0` | Antarmuka native Rust & utilitas inti  |
