@@ -1,7 +1,7 @@
 # TikTok Studio Rust — by jiwandev
 
 <p align="center">
-  <img src="./assets/screenshots/v168/v168-app-icon.png" alt="Logo baru TikTok Studio Rust v1.6.8" width="180" />
+  <img src="./images/v168/v168-app-icon.png" alt="Logo baru TikTok Studio Rust v1.6.8" width="180" />
 </p>
 
 > **Rilis `v1.6.8` — Logo baru menyeluruh, UI Broadcast Dark Mode makin rapi, VU meter 60 FPS, `Pause LIVE` lokal, tab khusus `Pembaruan`, dan perbaikan jalur slider di seluruh aplikasi!**
@@ -50,11 +50,11 @@ Semua paket resmi dapat diunduh melalui portal **[GitHub Releases](https://githu
 
 | `TikTok-Studio-Rust-by-jiwandev-v1.6.8-Setup.exe` (`0/69`) | `TikTok-Studio-Rust-by-jiwandev-v1.6.8-Portable.zip` (`0/64`) |
 | :---: | :---: |
-| [![VirusTotal Setup v1.6.8 0/69](./assets/screenshots/v168/vt_v168_setup.png)](https://www.virustotal.com/gui/file/2a2d03131999274067c36e73a52a8cd3095276d032fe34cccb7722e8cf6550bb) | [![VirusTotal Portable v1.6.8 0/64](./assets/screenshots/v168/vt_v168_portable.png)](https://www.virustotal.com/gui/file/e4befa64d3d24e866592f7469e86a0a3ccfa65c7f84fc7214ff31bcd058e8c78) |
+| [![VirusTotal Setup v1.6.8 0/69](./images/v168/vt_v168_setup.png)](https://www.virustotal.com/gui/file/2a2d03131999274067c36e73a52a8cd3095276d032fe34cccb7722e8cf6550bb) | [![VirusTotal Portable v1.6.8 0/64](./images/v168/vt_v168_portable.png)](https://www.virustotal.com/gui/file/e4befa64d3d24e866592f7469e86a0a3ccfa65c7f84fc7214ff31bcd058e8c78) |
 
 | `SHA256SUMS.txt` (`0/60`) |
 | :---: |
-| [![VirusTotal SHA256SUMS v1.6.8 0/60](./assets/screenshots/v168/vt_v168_sha256sums.png)](https://www.virustotal.com/gui/file/13f2d18d4ac5ec256a608236b4aefd5ab0c964e2946db2bb880f88b0e819595e) |
+| [![VirusTotal SHA256SUMS v1.6.8 0/60](./images/v168/vt_v168_sha256sums.png)](https://www.virustotal.com/gui/file/13f2d18d4ac5ec256a608236b4aefd5ab0c964e2946db2bb880f88b0e819595e) |
 
 ---
 
@@ -90,33 +90,33 @@ Semua paket resmi dapat diunduh melalui portal **[GitHub Releases](https://githu
 
 | Welcome & Logo Baru | 9 Tab Pengaturan & Ganti Font |
 | :---: | :---: |
-| ![Welcome & Logo Baru v1.6.8](./assets/screenshots/v168/v168-01-logo-welcome.jpg) | ![Pengaturan & Ganti Font v1.6.8](./assets/screenshots/v168/v168-02-settings-font.jpg) |
+| ![Welcome & Logo Baru v1.6.8](./images/v168/v168-01-logo-welcome.jpg) | ![Pengaturan & Ganti Font v1.6.8](./images/v168/v168-02-settings-font.jpg) |
 
 | Tab Khusus Pembaruan | Jalur Slider & Popup Atur Siaran |
 | :---: | :---: |
-| ![Tab Pembaruan v1.6.8](./assets/screenshots/v168/v168-03-updates-tab.jpg) | ![Jalur Slider & Atur Siaran v1.6.8](./assets/screenshots/v168/v168-04-slider-bitrate.jpg) |
+| ![Tab Pembaruan v1.6.8](./images/v168/v168-03-updates-tab.jpg) | ![Jalur Slider & Atur Siaran v1.6.8](./images/v168/v168-04-slider-bitrate.jpg) |
 
 | VU Meter 60 FPS & Soundboard Launchpad | Pause LIVE Lokal (Portrait & Landscape) |
 | :---: | :---: |
-| ![VU Meter & Soundboard v1.6.8](./assets/screenshots/v168/v168-05-vu-soundboard.jpg) | ![Pause LIVE Lokal v1.6.8](./assets/screenshots/v168/v168-06-pause-live.jpg) |
+| ![VU Meter & Soundboard v1.6.8](./images/v168/v168-05-vu-soundboard.jpg) | ![Pause LIVE Lokal v1.6.8](./images/v168/v168-06-pause-live.jpg) |
 
 | Live Feed Pop-out & Goody Bag Lokal | Drag Kanvas & Studio Preview |
 | :---: | :---: |
-| ![Live Feed Pop-out & Goody Bag v1.6.8](./assets/screenshots/v168/v168-07-livefeed-goodybag.jpg) | ![Drag Kanvas & Studio Preview v1.6.8](./assets/screenshots/v168/v168-08-canvas-preview.jpg) |
+| ![Live Feed Pop-out & Goody Bag v1.6.8](./images/v168/v168-07-livefeed-goodybag.jpg) | ![Drag Kanvas & Studio Preview v1.6.8](./images/v168/v168-08-canvas-preview.jpg) |
 
 | Kamera & Perangkat (5 Popup Terpisah) | Add Gifts 8-Thread & Tutorial 2 Kolom |
 | :---: | :---: |
-| ![Kamera & Perangkat v1.6.8](./assets/screenshots/v168/v168-09-devices-search.jpg) | ![Add Gifts & Tutorial v1.6.8](./assets/screenshots/v168/v168-10-gifts-tutorial.jpg) |
+| ![Kamera & Perangkat v1.6.8](./images/v168/v168-09-devices-search.jpg) | ![Add Gifts & Tutorial v1.6.8](./images/v168/v168-10-gifts-tutorial.jpg) |
 
 | Popup Seragam & Fix Stabilitas | Verifikasi & Paket Unduhan |
 | :---: | :---: |
-| ![Stabilitas & Catatan v1.6.8](./assets/screenshots/v168/v168-11-stability-fixes.jpg) | ![Verifikasi & Unduhan v1.6.8](./assets/screenshots/v168/v168-12-outro-download.jpg) |
+| ![Stabilitas & Catatan v1.6.8](./images/v168/v168-11-stability-fixes.jpg) | ![Verifikasi & Unduhan v1.6.8](./images/v168/v168-12-outro-download.jpg) |
 
 ### Layar Jeda Asli (`Pause LIVE` Lokal)
 
 | Portrait (`720×1280`) | Landscape (`1280×720`) |
 | :---: | :---: |
-| <img src="./assets/screenshots/v168/v168-pause-portrait.png" alt="Layar Pause LIVE Portrait" width="260" /> | <img src="./assets/screenshots/v168/v168-pause-landscape.png" alt="Layar Pause LIVE Landscape" width="460" /> |
+| <img src="./images/v168/v168-pause-portrait.png" alt="Layar Pause LIVE Portrait" width="260" /> | <img src="./images/v168/v168-pause-landscape.png" alt="Layar Pause LIVE Landscape" width="460" /> |
 
 ---
 
