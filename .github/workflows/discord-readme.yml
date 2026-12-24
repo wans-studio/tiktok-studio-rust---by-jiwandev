@@ -1,0 +1,33 @@
+name: Kirim Update README ke Discord
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'README.md'
+
+jobs:
+  send_to_discord:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil isi repo terbaru
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Kirim perubahan README ke Discord
+        env:
+          WEBHOOK_URL: ${{ secrets.DISCORD_UPDATE_WEBHOOK }}
+        run: |
+          if [ -z "$WEBHOOK_URL" ]; then
+            echo "DISCORD_UPDATE_WEBHOOK secret belum diset"
+            exit 1
+          fi
+          DIFF=$(git diff HEAD~1 HEAD -- README.md | grep '^+[^+]' | sed 's/^+//' || true)
+          if [ -z "$DIFF" ]; then
+            echo "Tidak ada baris baru di README.md"
+            exit 0
+          fi
+          MESSAGE=$(printf "🛠️ **Update & Fix Bug Terbaru (dari README)**\n\`\`\`\n%s\n\`\`\`" "$DIFF" | head -c 1900)
+          jq -n --arg content "$MESSAGE" '{content: $content}' > payload.json
+          curl -fsSL -H "Content-Type: application/json" -X POST -d @payload.json "$WEBHOOK_URL"
