@@ -1,122 +1,118 @@
 # TikTok Studio Rust — by jiwandev
 
 <p align="center">
-  <img src="./images/v168-app-icon.png" alt="Logo baru TikTok Studio Rust v1.6.8" width="180" />
+  <img src="./images/v168-app-icon.png" alt="Logo TikTok Studio Rust v1.6.9" width="180" />
 </p>
 
-> **Rilis `v1.6.8` — Logo baru menyeluruh, UI Broadcast Dark Mode makin rapi, VU meter 60 FPS, `Pause LIVE` lokal, tab khusus `Pembaruan`, dan perbaikan jalur slider di seluruh aplikasi!**
+> **Rilis `v1.6.9` — 27 perbaikan bug, 15 fitur baru, dan 20 optimisasi UI!**
 >
-> Gunakan tombol **Pause LIVE** untuk mute semua audio & menampilkan layar jeda tanpa memutus koneksi ke TikTok. Untuk cek rilis baru langsung dari aplikasi, buka **Pengaturan → Pembaruan**. Untuk laporan bug atau kendala, bergabung ke Discord atau salin **Help → LIVE Diagnostics → Copy report**.
+> Hadir dengan **Auto-Preset GPU** (NVIDIA/AMD/Intel, aman Dual GPU), **`Mulai LIVE` 1 klik** + indikator durasi `LIVE HH:MM:SS` real-time, **Live Feed in-panel** (`👁` / `👍` / `🪙` langsung ganti isi komentar tanpa popup), **Recording terpisah dari Streaming**, **Kurva Fader Kubik ala OBS**, **`Ringkasan Sesi LIVE`**, **`Background Blur` facecam**, **`Scrolling Text`**, **`Audio Duplikat Android 13+`**, dan **+68 terjemahan Bahasa Indonesia**.
+>
+> Masih bingung cara pasang, butuh rekomendasi setting sesuai spek PC, atau nemu bug? Gabung **[Discord JiwanDev](https://discord.gg/hgDBqEQkfa)** atau kirim log `.userdata\bridge_diag.log`.
 
 [Lapor bug atau usul fitur di Discord JiwanDev](https://discord.gg/hgDBqEQkfa)
 
 > [!CAUTION]
 > Proyek independen (*unofficial client*) disediakan apa adanya (*"as is"*). Segala risiko penggunaan (termasuk kendala akun, siaran, atau data) ditanggung oleh pengguna. Tidak berafiliasi dengan TikTok atau ByteDance Ltd.
 
-**TikTok Studio Rust — by jiwandev** adalah aplikasi desktop Windows 10/11 (x64) ringan untuk **live streaming** dan **rekaman (recording)** ke TikTok menggunakan **MediaSDK resmi (`v1.41.2`)** secara *headless*, dibalut antarmuka native **Rust (`eframe`/`egui`)** bergaya OBS Studio — jauh lebih hemat CPU, GPU, dan RAM dibanding studio bawaan berbasis Electron penuh.
+**TikTok Studio Rust — by jiwandev** adalah aplikasi desktop Windows 10/11 (x64) ringan untuk **live streaming** dan **rekaman (recording)** ke TikTok menggunakan **MediaSDK resmi (`v1.41.2`)** secara *headless*, dibalut antarmuka native **Rust (`eframe`/`egui`)** bergaya OBS Studio — ukuran runtime bersih **`824 MB`** (**`-51%`** dibanding versi resmi `1.694 MB`).
 
 **[Unduh rilis di GitHub Releases](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases)** · **[Panduan Keamanan & Verifikasi SHA256](./SECURITY.md)** · **[Website jiwandev.my.id](https://jiwandev.my.id)** · **[Support via SociaBuzz](https://sociabuzz.com/jiwanff/tribe)**
 
 ---
 
-## Unduh & Instalasi (`v1.6.8`)
+## Unduh & Instalasi (`v1.6.9`)
 
 Semua paket resmi dapat diunduh melalui portal **[GitHub Releases](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases)** untuk Windows 10/11 x64 (termasuk file verifikasi `SHA256SUMS.txt` dan **`scrcpy v5.1` sudah terbundel siap pakai**):
 
-| Paket Rilis (`v1.6.8`) | Cocok Untuk | Ukuran | SHA256 |
-| :--- | :--- | :---: | :--- |
-| **[`TikTok-Studio-Rust-by-jiwandev-v1.6.8-Setup.exe`](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases)** | Instalasi normal + shortcut Desktop & Start Menu + update in-app | `27.10 MB` | `2a2d03131999274067c36e73a52a8cd3095276d032fe34cccb7722e8cf6550bb` |
-| **[`TikTok-Studio-Rust-by-jiwandev-v1.6.8-Portable.zip`](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases)** | Ekstrak & langsung jalankan (`TikTok-Studio-Rust-by-jiwandev.exe`), bebas installer | `21.91 MB` | `e4befa64d3d24e866592f7469e86a0a3ccfa65c7f84fc7214ff31bcd058e8c78` |
-| **[`TikTok-Studio-Rust-by-jiwandev.exe`](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases)** | Binary utama (di dalam Setup & Portable) | `15.15 MB` | `38d9dc8dc55b6ab1a7833e78ad4b74c0b57e609a75c166608a9f3e3d4d0016d1` |
-| **[`SHA256SUMS.txt`](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases)** | Cek keaslian file resmi sebelum dijalankan | `335 B` | `13f2d18d4ac5ec256a608236b4aefd5ab0c964e2946db2bb880f88b0e819595e` |
+| Paket Rilis (`v1.6.9`) | Cocok Untuk | Ukuran | VirusTotal | SHA256 |
+| :--- | :--- | :---: | :---: | :--- |
+| **[`TikTok-Studio-Rust-by-jiwandev-v1.6.9-Portable.zip`](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases)** | **Rekomendasi** — ekstrak & langsung jalankan, bebas installer | `22.15 MB` | **`0/67` ✅** | `ed64ee5c8535a31fd810d77c9a340312126193195597b8aa40a25ccf0923d08e` |
+| **[`TikTok-Studio-Rust-by-jiwandev-v1.6.9-Setup.exe`](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases)** | Instalasi normal + shortcut Desktop & Start Menu | `27.39 MB` | `3/63` *(ML FP\*)* | `29c1f8e379851134eef2b0544aef45ec679035a8a0f7501750b266283cd88237` |
+| **[`TikTok-Studio-Rust-by-jiwandev.exe`](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases)** | Binary utama (di dalam Setup & Portable) | `15.94 MB` | — | `12b15eafbb0b4225bcfff514a1af468b46dd8d0542360a0ae5a94da7569e6ec1` |
+| **[`SHA256SUMS.txt`](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases)** | Cek keaslian file resmi sebelum dijalankan | `335 B` | **`0/61` ✅** | `9f2cd32ac7b1fee80cc099bf39e1e39c513e1c7f86ca9ab033901b64978b7592` |
 
 *(Cek juga [target/release/SHA256SUMS.txt](./target/release/SHA256SUMS.txt) untuk manifest build lokal terbaru.)*
 
 ### Langkah Pemasangan / Upgrade
 1. **Baru pertama kali install:**
-   - Unduh dari **[GitHub Releases](https://github.com/wans-studio/tiktok-studio-rust---by-jiwandev/releases)** dan jalankan `TikTok-Studio-Rust-by-jiwandev-v1.6.8-Setup.exe` (atau ekstrak `Portable.zip` ke folder baru, misalnya `D:\TikTok Studio Rust\`).
-   - Buka **`TikTok-Studio-Rust-by-jiwandev.exe`**. Pada popup **TikTok LIVE Engine Setup**, klik **Download v1.41.2** untuk mengunduh *core* MediaSDK resmi TikTok secara otomatis (terverifikasi MD5 & Windows Authenticode).
-   - Login akun TikTok melalui **QR Code** atau **Browser Login**, lalu atur *Scene* & langsung LIVE.
-2. **Upgrade dari versi lama (`v1.6.7` / `v1.6.6` / `v1.6.5`):**
-   - Jalankan Setup `v1.6.8` ke **folder instalasi lama** (atau timpa dengan isi `Portable.zip`).
-   - Installer otomatis mengganti binary lama ke `TikTok-Studio-Rust-by-jiwandev.exe` dan memperbarui ikon shortcut.
+   - Unduh **`Portable.zip`** *(rekomendasi, `0/67` di VirusTotal)* lalu ekstrak ke folder baru (misalnya `D:\TikTok Studio Rust\`), atau jalankan `TikTok-Studio-Rust-by-jiwandev-v1.6.9-Setup.exe`.
+   - Buka **`TikTok-Studio-Rust-by-jiwandev.exe`**. Pada popup **TikTok LIVE Engine Setup**, klik **Download v1.41.2** untuk mengunduh *core* MediaSDK resmi TikTok secara otomatis.
+   - Login akun TikTok melalui **QR Code** atau **Browser Login**, lalu atur *Scene* & klik **Mulai LIVE**.
+2. **Upgrade dari versi lama (`v1.6.8` / `v1.6.7` / sebelumnya):**
+   - Tutup aplikasi terlebih dahulu (termasuk `adb.exe` jika sedang aktif).
+   - Jalankan Setup `v1.6.9` ke **folder instalasi lama** (atau timpa dengan isi `Portable.zip`).
    - **TikTok Engine (`.runtime`) dipakai ulang otomatis** (tidak perlu download ulang) dan login/scene lama Anda di `.userdata` tetap aman.
-   - *(Opsional)* Sebelum upgrade besar, gunakan menu **Backup / Restore Profile (JSON)** di menu Scenes/Settings untuk cadangan profil.
 
-> [!TIP]
-> **0 Deteksi di VirusTotal (`v1.6.8`):** Hasil pemindaian resmi menunjukkan **0/69 deteksi** pada `Setup.exe`, **0/64 deteksi** pada `Portable.zip`, dan **0/60 deteksi** pada `SHA256SUMS.txt`. Lihat bukti scan di bawah & cara verifikasi SHA256 di **[SECURITY.md](./SECURITY.md)**.
+> [!NOTE]
+> **\*Kenapa muncul peringatan Windows SmartScreen / `3/63` di VirusTotal pada `Setup.exe`?**
+> Aplikasi gratis & *open-source* ini **belum menggunakan sertifikat *Code Signing*** (tanda tangan digital berbayar) dan `Setup.exe` memakai *self-extractor* Rust yang mengekstrak file `adb.exe` & `scrcpy.exe`. Hal tersebut sering memicu **false positive berbasis Machine Learning / heuristik** (misalnya `Wacatac.C!ml`, `ML.Attribute.HighConfidence`, atau `Bkav Pro`), bukan malware.
+> - Bukti pemindaian: **`Portable.zip` (`contains-pe`) bersih `0/67`** dan **`SHA256SUMS.txt` bersih `0/61`**.
+> - Jika ragu, gunakan **`Portable.zip`**, unduh **hanya** dari link resmi GitHub Releases, dan selalu cocokkan hash file dengan **`SHA256SUMS.txt`**. Lihat panduan lengkap di **[SECURITY.md](./SECURITY.md)**.
 
-### Hasil Scan VirusTotal (`v1.6.8` — 0 Deteksi)
+### Hasil Scan VirusTotal (`v1.6.9`)
 
-| `TikTok-Studio-Rust-by-jiwandev-v1.6.8-Setup.exe` (`0/69`) | `TikTok-Studio-Rust-by-jiwandev-v1.6.8-Portable.zip` (`0/64`) |
+| `Portable.zip` (**`0/67` ✅**) | `SHA256SUMS.txt` (**`0/61` ✅**) |
 | :---: | :---: |
-| [![VirusTotal Setup v1.6.8 0/69](./images/vt_v168_setup.png)](https://www.virustotal.com/gui/file/2a2d03131999274067c36e73a52a8cd3095276d032fe34cccb7722e8cf6550bb) | [![VirusTotal Portable v1.6.8 0/64](./images/vt_v168_portable.png)](https://www.virustotal.com/gui/file/e4befa64d3d24e866592f7469e86a0a3ccfa65c7f84fc7214ff31bcd058e8c78) |
+| [![VirusTotal Portable v1.6.9 0/67](./images/vt_v169_portable.png)](https://www.virustotal.com/gui/file/ed64ee5c8535a31fd810d77c9a340312126193195597b8aa40a25ccf0923d08e) | [![VirusTotal SHA256SUMS v1.6.9 0/61](./images/vt_v169_sha256sums.png)](https://www.virustotal.com/gui/file/9f2cd32ac7b1fee80cc099bf39e1e39c513e1c7f86ca9ab033901b64978b7592) |
 
-| `SHA256SUMS.txt` (`0/60`) |
+| `Setup.exe` (`3/63` — False Positive ML / Unsigned) |
 | :---: |
-| [![VirusTotal SHA256SUMS v1.6.8 0/60](./images/vt_v168_sha256sums.png)](https://www.virustotal.com/gui/file/13f2d18d4ac5ec256a608236b4aefd5ab0c964e2946db2bb880f88b0e819595e) |
+| [![VirusTotal Setup v1.6.9 3/63](./images/vt_v169_setup.png)](https://www.virustotal.com/gui/file/29c1f8e379851134eef2b0544aef45ec679035a8a0f7501750b266283cd88237) |
 
 ---
 
-## Pembaruan Utama di `v1.6.8`
+## Pembaruan Utama di `v1.6.9`
 
-### Logo Baru & Branding Seragam
-- **Logo baru di seluruh aplikasi & installer:** `app-icon.ico` (6 ukuran 16–256px), `app-icon.png`, dan tekstur RGBA tertanam langsung di aplikasi utama, installer, taskbar, Start Menu, Desktop shortcut (`IconLocation`), serta *Add/Remove Programs* (`DisplayIcon`).
+> Audit lengkap teknis tersedia di **[docs/v1.6.9/AUDIT_PERUBAHAN_V1.6.9.md](./docs/v1.6.9/AUDIT_PERUBAHAN_V1.6.9.md)**.
 
-### Fitur Baru & Peningkatan Pengaturan
-- **Tab khusus `Pembaruan` / `Updates`:** Dipisahkan dari tab `Tentang` dan diletakkan tepat di bawah `Pintasan`. Klik **Cek Pembaruan** akan menampilkan notifikasi bila sudah terbaru, atau menawarkan **Unduh & Pasang Update** saat rilis berikutnya tersedia (untuk versi *Setup*; versi *Portable* diarahkan ke GitHub Releases).
-- **Ganti Font Antarmuka (Sistem Windows):** Pilihan font sistem di tab `Umum` tanpa membebani ukuran installer, lengkap dengan tombol **Bawaan** (`26px`).
-- **Redesain 9 Tab `Pengaturan`:** Seluruh tab (`Umum`, `Siaran`, `Keluaran`, `Audio`, `Video`, `Adaptif`, `Pintasan`, `Pembaruan`, `Tentang`) memakai desain kartu yang lebih bersih dan konsisten; typo `AdaptiF` → `Adaptif` diperbaiki; daftar `Pintasan` ikut memanjang dinamis saat jendela diperbesar.
-- **`Pause LIVE` Lokal (`Lanjutkan LIVE`):** Satu klik untuk mute semua audio dan menampilkan layar jeda **16:9 / 9:16** paling atas (`top-most`) sementara koneksi stream ke TikTok tetap berjalan. *(Bukan fitur pause resmi server TikTok.)*
-- **`Goody Bag (Lokal)` & `Pin comment`:** Undian acak penonton unik dari chat tanpa menyentuh koin/API giveaway TikTok, serta penyematan komentar lokal.
+### Performa, Stabilitas & Live Feed
+- **Auto-Preset Encoder GPU (Dual GPU Safe):** Menyesuaikan generasi GPU otomatis — NVIDIA (`GTX 700/900/1000` → `p2`, `GTX 16xx/RTX 20xx` → `p3`, `RTX 30xx–50xx` → `p4`), AMD (`RX 400/500/Vega` → `speed`, `RX 5000–9000` → `balanced`), Intel (`HD/UHD` → `veryfast`, `Iris Xe/Arc` → `balanced`).
+- **Status Bar Kanan Bawah Baru (Tanpa Box):** Ringkas di kiri `@username`: **`Video · Audio · FPS · CPU · GPU · RAM`**.
+- **Anti-Zoom Saat Mulai LIVE & Anti-Crop Scene:** Menonaktifkan `compact_preview`, mereset transform kamera saat pindah scene, share `ls_fav` (Media Source) di mode Double Layout agar tidak 2× decode, dan menghapus auto-`finishRoom` saat IPC putus sesaat.
+- **Browser Source Anti-Stuck & Fix Image Picker:** Fallback `2500ms` pasca `dom-ready` agar MediaShare/iframe tidak stuck `Loading...`, plus filter gambar lebih lengkap (`*.png;*.jpg;*.jpeg;*.webp;*.bmp;*.gif`).
+- **Alur `Mulai LIVE` 1 Klik & `LIVE HH:MM:SS` Real-Time:** Menghapus popup otomatis `Cek pengaturan LIVE` pasca engine siap; tombol utama di `Atur siaran` langsung **`Mulai LIVE`**, lengkap dengan badge durasi real-time di header Live Feed.
+- **Live Feed In-Panel & Menu `☰` Baru:** Klik `👁` / `👍` / `🪙` langsung mengganti isi kolom komentar (tanpa pop-up menutupi preview). Menu `☰` memuat **`Salin Link LIVE`**, **`Mod` (In-App)**, **`Riwayat Gift`**, dan **`Suara lokal (TTS)`** (termasuk opsi baca penonton masuk).
+- **Soft Light Mode, Pop-out Tajam & Auto-Reset:** Background mode Light lebih lembut (`#D6DCE5`), pop-out chat menjaga ketajaman teks 100%, serta komentar & counter otomatis kembali ke `0` setelah `End LIVE`.
 
-### Performa, Visual & Popup
-- **Fix Global Jalur Slider:** Seluruh slider (termasuk bitrate di `Atur siaran`, `Cek pengaturan LIVE`, dan `Pengaturan`) kini menampilkan jalur kontras (`#30394A`) + garis isi biru (`slider_trailing_fill`).
-- **VU Meter 60 FPS & Soundboard Launchpad:** Polling `33ms` saat fokus dengan *instant attack* + *exponential decay*, gain maksimal `+18 dB`, penghapusan pill `Global`, serta Soundboard Launchpad berwarna.
-- **`Live Feed Pop-out` 3 Baris & Smooth Drag:** Header ditata 3 baris tanpa tumpang tindih dengan penyimpanan posisi *debounce* `450ms` agar mulus saat digeser.
-- **Drag Overlay & `Studio Preview`:** Geser source di kanvas lebih responsif dengan garis snap merah, indikator lock merah, tombol `Open Preview` sejajar, dan toolbar 1 baris modern.
-- **`Kamera & Perangkat`, Pencarian Sumber & Popup HP Terpisah:** Menu `Kamera & HP` berganti menjadi `Kamera & Perangkat`, kotak `Cari sumber...` lebih modern, dan seluruh koneksi HP dipisah menjadi **1 fitur = 1 popup** (Android USB, Android Wi-Fi, Direct USB Webcam Android 14+, Cast iPhone USB, Cast iPhone AirPlay).
-- **Viewer Wishes `Add Gifts` & `Tutorial` 2 Kolom:** Worker ikon gift diperbesar (`3 → 8 thread`, timeout `12s → 6s`). Popup `Tutorial` dirapikan menjadi 2 kolom proporsional (`780×480 px`) dengan langkah bernomor.
-- **Penyeragaman Popup Pendukung:** `Welcome`, `Atur siaran` (3 kartu, tombol `Selesai` selalu terlihat), `Menyiapkan engine`, `Account`, `ReaStream DAW`, `Remote Control QR`, `Source Properties`, dan `LIVE Diagnostics`.
+### Recording, Audio Pro, Visual & Perangkat
+- **Recording Terpisah dari Streaming:** Toggle `Sama dengan pengaturan Streaming` (default ON); bila dimatikan bisa atur `Encoder`, `Resolusi`, `FPS`, `Bitrate`, dan `Audio Bitrate` khusus Recording & Replay Buffer.
+- **Kurva Fader Kubik ala OBS & VU Meter 60 FPS:** `50% = 0.0 dB`, `25% = -18.1 dB`, `0% = mute` untuk semua channel; ducking khusus mic; mute mic dipaksa `0.0`; **auto-detect HDMI Audio**, **App Audio auto-rebind & retry**, serta **warning Mic Loopback** (`Stereo Mix`, dll.).
+- **`Stream Delay` (`0–300 dtk`):** Anti stream-sniping langsung di `Pengaturan → Siaran`.
+- **Modal `Filters` Redesign, `Background Blur` & `Scrolling Text`:** Efek blur facecam dengan slider `Strength`, teks berjalan di source `Text`, peringatan Media Source (`>50 MB` / non-MP4), serta **Import OBS** lebih presisi (`bounds_align`, rotasi 90°, skala/lock `Group`) dengan tombol **`Import`** yang selalu terlihat.
+- **Mirroring HP & Panduan Lengkap:** Checkbox opsional **`Audio Duplikat (HP + PC) · Android 13+`** (`scrcpy --audio-dup`), modal Android/iPhone dirapikan, **`Direct USB Webcam (Android 14+)`** dipindah ke bawah **`Kamera HP (USB)`**, **+68 terjemahan Bahasa Indonesia baru**, dan panduan `IN_APP_GUIDE` diperbarui.
+- **`Ringkasan Sesi LIVE` & `✂ Clip LIVE`:** Popup otomatis pas selesai LIVE (Durasi, Puncak Penonton, Like, Koin, Pengikut Baru, Share, Top 3 Gift/Like, & `Salin Ringkasan`) serta tombol **`Clip LIVE`** di dock Kontrol.
+- **Log Diagnostik `bridge_diag.log`:** Pencatatan aman (tanpa cookie/token/URL sensitif) di `.userdata\bridge_diag.log` untuk mempermudah pengecekan bug.
 
-### Verifikasi & Catatan Jujur (`v1.6.8`)
-- **274 tes Rust**, **206 tes Bridge**, dan `cargo clippy --all-targets -- -D warnings` lulus dengan **0 warning**.
-- **147 file** identik pada paket `Portable.zip` (`21.91 MB`) dan installer `Setup.exe` (`27.10 MB`).
-- *Catatan jujur:* pengujian perangkat fisik (HP, capture card HDMI, iPhone fisik) dan **Dual Output** pada akun TikTok masih perlu verifikasi langsung. Fitur `Goody Bag` dan `Pause LIVE` berjalan **lokal** di aplikasi.
+### Verifikasi & Catatan Jujur (`v1.6.9`)
+- **`cargo clippy --workspace --all-targets -- -D warnings`:** lulus (**0 warning**).
+- **`node --test bridge/test/*.test.js`:** **212 / 212 lulus**.
+- **Ukuran runtime bersih di disk:** **`824 MB`** vs **`1.694 MB`** resmi (**`-51%`**).
+- *Catatan jujur:* Beberapa perbaikan lanjutan tetap perlu uji pada perangkat fisik & sesi LIVE TikTok nyata (khususnya Dual Output `BUG-004` pada akun resmi, kualitas NVENC `p4`, `Point Blank` + kamera, `scrcpy` audio fisik, dan mode `18+`).
 
 ---
 
-## Galeri `v1.6.8`
+## Galeri `v1.6.9`
 
-| Welcome & Logo Baru | 9 Tab Pengaturan & Ganti Font |
+| Sapaan & Ringkasan Update `v1.6.9` | Auto-Preset GPU & Status Bar Baru |
 | :---: | :---: |
-| ![Welcome & Logo Baru v1.6.8](./images/v168-01-logo-welcome.jpg) | ![Pengaturan & Ganti Font v1.6.8](./images/v168-02-settings-font.jpg) |
+| ![Reveal v1.6.9](./images/v169-01-reveal.jpg) | ![Auto-Preset GPU & Status Bar v1.6.9](./images/v169-02-gpu-statusbar.jpg) |
 
-| Tab Khusus Pembaruan | Jalur Slider & Popup Atur Siaran |
+| Live Feed In-Panel & Menu `☰` | Recording Terpisah & Fader Kubik OBS |
 | :---: | :---: |
-| ![Tab Pembaruan v1.6.8](./images/v168-03-updates-tab.jpg) | ![Jalur Slider & Atur Siaran v1.6.8](./images/v168-04-slider-bitrate.jpg) |
+| ![Live Feed In-Panel v1.6.9](./images/v169-03-live-feed.jpg) | ![Recording & Fader Kubik v1.6.9](./images/v169-04-rec-audio.jpg) |
 
-| VU Meter 60 FPS & Soundboard Launchpad | Pause LIVE Lokal (Portrait & Landscape) |
+| Filters Baru, Import OBS & HP Mirroring | Ringkasan Sesi LIVE, Clip LIVE & Bahasa ID |
 | :---: | :---: |
-| ![VU Meter & Soundboard v1.6.8](./images/v168-05-vu-soundboard.jpg) | ![Pause LIVE Lokal v1.6.8](./images/v168-06-pause-live.jpg) |
+| ![Filters, Import OBS & HP v1.6.9](./images/v169-05-filters-phone.jpg) | ![Ringkasan Sesi LIVE v1.6.9](./images/v169-06-summary-id.jpg) |
 
-| Live Feed Pop-out & Goody Bag Lokal | Drag Kanvas & Studio Preview |
+| Hasil Scan VirusTotal `v1.6.9` | Bantuan, Komunitas & Lapor Bug |
 | :---: | :---: |
-| ![Live Feed Pop-out & Goody Bag v1.6.8](./images/v168-07-livefeed-goodybag.jpg) | ![Drag Kanvas & Studio Preview v1.6.8](./images/v168-08-canvas-preview.jpg) |
+| ![VirusTotal v1.6.9](./images/v169-07-virustotal.jpg) | ![Bantuan & Komunitas v1.6.9](./images/v169-08-help-community.jpg) |
 
-| Kamera & Perangkat (5 Popup Terpisah) | Add Gifts 8-Thread & Tutorial 2 Kolom |
-| :---: | :---: |
-| ![Kamera & Perangkat v1.6.8](./images/v168-09-devices-search.jpg) | ![Add Gifts & Tutorial v1.6.8](./images/v168-10-gifts-tutorial.jpg) |
-
-| Popup Seragam & Fix Stabilitas | Verifikasi & Paket Unduhan |
-| :---: | :---: |
-| ![Stabilitas & Catatan v1.6.8](./images/v168-11-stability-fixes.jpg) | ![Verifikasi & Unduhan v1.6.8](./images/v168-12-outro-download.jpg) |
-
-### Layar Jeda Asli (`Pause LIVE` Lokal)
-
-| Portrait (`720×1280`) | Landscape (`1280×720`) |
-| :---: | :---: |
-| <img src="./images/v168-pause-portrait.png" alt="Layar Pause LIVE Portrait" width="260" /> | <img src="./images/v168-pause-landscape.png" alt="Layar Pause LIVE Landscape" width="460" /> |
+| Verifikasi Build & Unduhan `v1.6.9` |
+| :---: |
+| ![Verifikasi & Outro v1.6.9](./images/v169-09-outro.jpg) |
 
 ---
 
